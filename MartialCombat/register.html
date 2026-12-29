@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Membership Registration | Hornbill Martial Arts Academy</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/register.js" defer></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header>
+        <div class="logo">
+            <span>HORNBILL MARTIAL ARTS ACADEMY</span>
+        </div>
+
+        <button type="button" id="menu-toggle" class="menu-toggle"
+                aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-nav">
+            &#9776;
+        </button>
+
+        <nav id="main-nav" aria-label="Main menu">
+            <ul class="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="program.html">Programs</a></li>
+                <li><a class="active" href="register.html" aria-current="page">Registration</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" class="registration-section">
+        <h1>Membership Registration</h1>
+        <p>Join Hornbill Martial Arts Academy today.</p>
+
+        <form id="register-form">
+
+            <div class="form-group">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" name="fullname" autocomplete="name"
+                       placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel"
+                       placeholder="e.g. 012-345 6789" pattern="[0-9+\s\-]{9,16}" required>
+            </div>
+
+            <div class="form-group">
+                <label for="program">Select Program</label>
+                <select id="program" name="program" required>
+                    <option value="">Choose a program</option>
+                    <option value="Jiu-jitsu">Jiu-jitsu</option>
+                    <option value="Karate">Karate</option>
+                    <option value="Judo">Judo</option>
+                    <option value="Muay Thai">Muay Thai</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="program2">Second Program (Advanced plan only)</label>
+                <select id="program2" name="program2">
+                    <option value="">None</option>
+                    <option value="Jiu-jitsu">Jiu-jitsu</option>
+                    <option value="Karate">Karate</option>
+                    <option value="Judo">Judo</option>
+                    <option value="Muay Thai">Muay Thai</option>
+                </select>
+            </div>
+
+            <fieldset class="form-group">
+                <legend>Registration Type</legend>
+                <div class="radio-group">
+                    <label><input type="radio" name="registrationType" value="New Member" checked> New Member</label>
+                    <label><input type="radio" name="registrationType" value="Renewal"> Renewal</label>
+                </div>
+            </fieldset>
+
+            <div class="form-group">
+                <label for="experience">Experience Level</label>
+                <select id="experience" name="experience" required>
+                    <option value="">Select your experience</option>
+                    <option value="Beginner">Beginner</option>
+                    <option value="Intermediate">Intermediate</option>
+                    <option value="Advanced">Advanced</option>
+                </select>
+            </div>
+
+            <fieldset class="price-details">
+                <legend>Select Membership Plan (monthly)</legend>
+                <div class="radio-group">
+                    <label><input type="radio" name="membership" value="Basic" required> Basic: 1 art, 2 sessions a week (RM 45)</label>
+                    <label><input type="radio" name="membership" value="Intermediate"> Intermediate: 1 art, 3 sessions a week (RM 60)</label>
+                    <label><input type="radio" name="membership" value="Advanced"> Advanced: any 2 arts, 5 sessions a week (RM 75)</label>
+                    <label><input type="radio" name="membership" value="Elite"> Elite: unlimited classes (RM 100)</label>
+                    <label><input type="radio" name="membership" value="Junior"> Junior: all kids' martial arts sessions (RM 45)</label>
+                </div>
+            </fieldset>
+
+            <button type="submit" class="submit-btn">Proceed to Payment</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hornbill Martial Arts Academy. All rights reserved.</p>
+        <p><a href="index.html">Back to Home</a></p>
+    </footer>
+</body>
+</html>
