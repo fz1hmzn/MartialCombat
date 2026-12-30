@@ -96,22 +96,29 @@
         } else {
             const payment = JSON.parse(saved);
 
-            // Each element id and the value it should show
+            const monthlyFee = Number(payment.membershipFee ?? payment.total ?? 0);
+            const totalAmount = Number(payment.total ?? monthlyFee);
+
             const values = {
-                "customer-name": payment.fullname,
-                "customer-phone": payment.phone,
-                "customer-program": payment.program,
-                "customer-type": payment.registrationType,
-                "customer-experience": payment.experience,
-                "membership-name": payment.membership,
-                "membership-price": "RM " + payment.membershipFee,
-                "payment-method": payment.paymentMethod,
-                "total-price": "RM " + payment.total,
-                "payment-status": payment.paymentStatus
+                "customer-name": payment.fullname || "",
+                "customer-phone": payment.phone || "",
+                "customer-program": payment.program2
+                    ? payment.program + " and " + payment.program2
+                    : (payment.program || ""),
+                "customer-type": payment.registrationType || "",
+                "customer-experience": payment.experience || "",
+                "membership-name": payment.membership || "",
+                "membership-price": "RM " + monthlyFee.toFixed(2),
+                "payment-method": payment.paymentMethod || "",
+                "total-price": "RM " + totalAmount.toFixed(2),
+                "payment-status": payment.paymentStatus || "Demo Payment Confirmed"
             };
 
             for (const id in values) {
-                document.getElementById(id).textContent = values[id];
+                const el = document.getElementById(id);
+                if (el) {
+                    el.textContent = values[id];
+                }
             }
         }
     </script>
