@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Jiu-jitsu, Karate, Judo and Muay Thai classes at Hornbill Martial Arts Academy.">
+    <title>Home | Hornbill Martial Arts Academy</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header>
+        <div class="logo">
+            <span>HORNBILL MARTIAL ARTS ACADEMY</span>
+        </div>
+
+        <button type="button" id="menu-toggle" class="menu-toggle"
+                aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-nav">
+            &#9776;
+        </button>
+
+        <nav id="main-nav" aria-label="Main menu">
+            <ul class="navbar">
+                <li><a class="active" href="index.html" aria-current="page">Home</a></li>
+                <li><a href="program.html">Programs</a></li>
+                <li><a href="register.html">Registration</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <section id="hero">
+            <div class="hero-text">
+                <h1>Train Hard, Work Smart</h1>
+                <p>Start your martial arts journey with us.</p>
+                <a class="btn" href="register.html">Join Us</a>
+            </div>
+            <div class="hero-img-wrap">
+                <img class="hero-img" src="images/hero.jpg.jpg" alt="Martial arts training">
+            </div>
+        </section>
+
+        <section id="welcome">
+            <h2>Our Training Programs</h2>
+
+            <div class="gallery">
+                <figure>
+                    <img src="images/jiujiutsu.jpg.jpg" alt="Jiu-jitsu training">
+                    <figcaption>Jiu-jitsu</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/karate.jpg.jpg" alt="Karate training">
+                    <figcaption>Karate</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/judo.jpg.jpg" alt="Judo training">
+                    <figcaption>Judo</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/muaythai.jpg.jpg" alt="Muay Thai training">
+                    <figcaption>Muay Thai</figcaption>
+                </figure>
+            </div>
+
+            <a class="btn" href="program.html">View Our Programs</a>
+        </section>
+
+        <section id="timetable">
+            <h2>Class Timetable</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr><th scope="col">Time</th><th scope="col">Monday</th><th scope="col">Tuesday</th><th scope="col">Wednesday</th><th scope="col">Thursday</th><th scope="col">Friday</th><th scope="col">Saturday</th><th scope="col">Sunday</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">06:00&ndash;07:30</th><td>Jiu-jitsu</td><td>Karate</td><td>Judo</td><td>Jiu-jitsu</td><td>Muay Thai</td><td>&ndash;</td><td>&ndash;</td></tr>
+                        <tr><th scope="row">08:00&ndash;10:00</th><td>Muay Thai</td><td>Private tuition</td><td>Private tuition</td><td>Private tuition</td><td>Jiu-jitsu</td><td>Private tuition</td><td>Private tuition</td></tr>
+                        <tr><th scope="row">10:30&ndash;12:00</th><td>Private tuition</td><td>Private tuition</td><td>Private tuition</td><td>Private tuition</td><td>Private tuition</td><td>Judo</td><td>Karate</td></tr>
+                        <tr><th scope="row">13:00&ndash;14:30</th><td>Open mat</td><td>Open mat</td><td>Open mat</td><td>Open mat</td><td>Open mat</td><td>Karate</td><td>Judo</td></tr>
+                        <tr><th scope="row">15:00&ndash;17:00</th><td>Kids jiu-jitsu</td><td>Kids judo</td><td>Kids karate</td><td>Kids jiu-jitsu</td><td>Kids judo</td><td>Muay Thai</td><td>Jiu-jitsu</td></tr>
+                        <tr><th scope="row">17:30&ndash;19:00</th><td>Karate</td><td>Muay Thai</td><td>Judo</td><td>Jiu-jitsu</td><td>Muay Thai</td><td>&ndash;</td><td>&ndash;</td></tr>
+                        <tr><th scope="row">19:00&ndash;21:00</th><td>Jiu-jitsu</td><td>Judo</td><td>Jiu-jitsu</td><td>Karate</td><td>Private tuition</td><td>&ndash;</td><td>&ndash;</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="prices">
+            <h2>Prices</h2>
+            <div class="table-wrap">
+                <table>
+                    <caption>Membership (monthly)</caption>
+                    <tbody>
+                        <tr><th scope="row">Basic (1 martial art, 2 sessions per week)</th><td>RM 45</td></tr>
+                        <tr><th scope="row">Intermediate (1 martial art, 3 sessions per week)</th><td>RM 60</td></tr>
+                        <tr><th scope="row">Advanced (any 2 martial arts, 5 sessions per week)</th><td>RM 75</td></tr>
+                        <tr><th scope="row">Elite (unlimited classes)</th><td>RM 100</td></tr>
+                        <tr><th scope="row">Junior (all kids' martial arts sessions)</th><td>RM 45</td></tr>
+                    </tbody>
+                </table>
+
+                <table>
+                    <caption>Courses and fitness</caption>
+                    <tbody>
+                        <tr><th scope="row">Private martial arts tuition, per hour</th><td>RM 25</td></tr>
+                        <tr><th scope="row">Six-week beginners' self-defence course (two 1-hour sessions per week)</th><td>RM 300</td></tr>
+                        <tr><th scope="row">Fitness room, per visit</th><td>RM 10</td></tr>
+                        <tr><th scope="row">Personal fitness training, per hour</th><td>RM 60</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>About Us</h2>
+            <p>Hornbill Martial Arts Academy helps people build skill, confidence, fitness and discipline.</p>
+            <p>We offer Jiu-jitsu, Karate, Judo and Muay Thai classes, including kids' sessions, private tuition, personal fitness training and a six-week beginners' self-defence course.</p>
+        </section>
+
+        <aside id="hours">
+            <h2>Opening Hours</h2>
+            <p>Monday to Friday: 6:00am to 9:00pm</p>
+            <p>Saturday and Sunday: 8:00am to 5:00pm</p>
+            <address>
+                Lot 287, Jalan Example, Kuching<br>
+                <a href="tel:+6010234567">+60 10 234567</a>
+            </address>
+        </aside>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hornbill Martial Arts Academy. All rights reserved.</p>
+        <p><a href="#main">Back to top</a></p>
+    </footer>
+</body>
+</html>

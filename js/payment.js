@@ -4,7 +4,6 @@ document.addEventListener("DOMContentLoaded", function () {
     // Read registration details from URL
     const params = new URLSearchParams(window.location.search);
 
-    // Get values
     const fullname = params.get("fullname") || "";
     const phone = params.get("phone") || "";
     const program = params.get("program") || "";
@@ -24,7 +23,7 @@ document.addEventListener("DOMContentLoaded", function () {
     document.getElementById("experience").textContent = experience;
     document.getElementById("membership").textContent = membership;
 
-    // Correct membership prices from register.html
+    // Membership prices
     const prices = {
         "Basic": 45,
         "Intermediate": 60,
@@ -33,11 +32,14 @@ document.addEventListener("DOMContentLoaded", function () {
         "Junior": 45
     };
 
-    const fee = prices[membership] || 0;
+    const fee = prices[membership] ?? 0;
 
     // Display payment amount
-    document.getElementById("membership-fee").textContent = "RM " + fee.toFixed(2);
-    document.getElementById("total").textContent = "RM " + fee.toFixed(2);
+    document.getElementById("membership-fee").textContent =
+        "RM " + fee.toFixed(2);
+
+    document.getElementById("total").textContent =
+        "RM " + fee.toFixed(2);
 
     // Confirm payment
     document.getElementById("confirm-payment").addEventListener("click", function () {
@@ -53,7 +55,7 @@ document.addEventListener("DOMContentLoaded", function () {
             return;
         }
 
-        // Save information for confirmation page
+        // Save all registration and payment information
         const paymentDetails = {
             fullname: fullname,
             phone: phone,
@@ -62,15 +64,19 @@ document.addEventListener("DOMContentLoaded", function () {
             registrationType: registrationType,
             experience: experience,
             membership: membership,
+            membershipFee: fee,
             paymentMethod: selectedPayment.value,
-            total: fee
+            total: fee,
+            paymentStatus: "Demo Payment Confirmed"
         };
 
+        // Store information for confirmation page
         sessionStorage.setItem(
             "paymentDetails",
             JSON.stringify(paymentDetails)
         );
 
+        // Open confirmation page
         window.location.href = "confirmation.html";
     });
 
